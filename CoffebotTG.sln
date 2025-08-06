@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CoffeBotAPI", "CoffeBotAPI\CoffeBotAPI.csproj", "{75F07D3D-D779-4D95-8792-9A3C7B5FBF91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "СoffeBotTelegram", "СoffeBotTelegram\СoffeBotTelegram.csproj", "{655B2A58-936A-4D0C-A748-E876D0AADE49}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{75F07D3D-D779-4D95-8792-9A3C7B5FBF91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75F07D3D-D779-4D95-8792-9A3C7B5FBF91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75F07D3D-D779-4D95-8792-9A3C7B5FBF91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75F07D3D-D779-4D95-8792-9A3C7B5FBF91}.Release|Any CPU.Build.0 = Release|Any CPU
+		{655B2A58-936A-4D0C-A748-E876D0AADE49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{655B2A58-936A-4D0C-A748-E876D0AADE49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{655B2A58-936A-4D0C-A748-E876D0AADE49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{655B2A58-936A-4D0C-A748-E876D0AADE49}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
